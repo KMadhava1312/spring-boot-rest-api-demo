@@ -7,9 +7,9 @@ add supplier :
    post request : http://localhost:8081/api/addSupplier
    
    {
-    "suppName": "ISRO",
+    "suppName": "Maruthi",
     "location": "India",
-    "details": "Spacecraft and components"
+    "details": "Cars"
     }
 ---------------------------------------------------  
 add suppliers (post request) : http://localhost:8081/api/addSuppliers    
